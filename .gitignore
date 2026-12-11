@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Tarefa 05 ---
+.env
+.venv/

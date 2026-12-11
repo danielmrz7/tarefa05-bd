@@ -1,0 +1,15 @@
+services:
+  mariadb:
+    image: mariadb:11
+    container_name: biblioteca-mariadb
+    environment:
+      MARIADB_ROOT_PASSWORD: root123
+      MARIADB_DATABASE: biblioteca
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./sql:/docker-entrypoint-initdb.d
+      - mariadb_data:/var/lib/mysql
+
+volumes:
+  mariadb_data:
